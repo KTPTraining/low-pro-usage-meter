@@ -1,0 +1,11 @@
+{
+  "name": "low-pro-usage-meter",
+  "version": "1.0.0",
+  "description": "Usage meters under the message box in the Claude Desktop app's Code tab: context, 5-hour and weekly plan limits with time left. Based on desktop-statusline 0.1.1 by George Liu (MIT).",
+  "author": { "name": "bigjonthedragon", "url": "https://github.com/KTPTraining" },
+  "homepage": "https://github.com/KTPTraining/low-pro-usage-meter",
+  "repository": "https://github.com/KTPTraining/low-pro-usage-meter",
+  "license": "MIT",
+  "keywords": ["mod", "desktop", "usage-limits", "context"],
+  "types": "./types/index.d.ts"
+}
