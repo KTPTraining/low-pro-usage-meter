@@ -1,0 +1,8 @@
+{
+  "name": "low-pro-usage-meter",
+  "description": "Low-profile usage meters for the Claude Desktop Code tab",
+  "owner": { "name": "bigjonthedragon" },
+  "plugins": [
+    { "name": "low-pro-usage-meter", "source": "./", "description": "Context, 5-hour and weekly usage meters under the message box in the Claude Desktop Code tab" }
+  ]
+}
